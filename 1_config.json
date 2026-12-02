@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "clinical_exams": {
+    "TUANHOAN": {
+      "text": "Tim đều, Tăng huyết áp",
+      "classification": "Loại III",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "HOHAP": {
+      "text": "Phổi thô",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "TIEUHOA": {
+      "text": "Ăn uống kém",
+      "classification": "Loại II",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "THANTIETNIEU": {
+      "text": "Tiểu được",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "NOITIET": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "COXUONGKHOP": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "THANKINH": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "TAMTHAN": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "NGOAIKHOA": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "DALIEU": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "SANPHUKHOA": {
+      "text": "Chưa ghi nhận bất thường",
+      "classification": "Loại I",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "CACBENHVEMAT": {
+      "text": "Giảm thị lực",
+      "classification": "Loại II",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "CACBENHVETAIMUIHONG": {
+      "text": "Giảm thính lực",
+      "classification": "Loại II",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "CACBENHVERANGHAMMAT": {
+      "text": "Sâu răng",
+      "classification": "Loại II",
+      "doctor": "Dương Nguyễn Duy"
+    },
+    "KETQUAKHAMTHILUC_KHONGKINH_MATPHAI": {
+      "text": ""
+    },
+    "KETQUAKHAMTHILUC_KHONGKINH_MATTRAI": {
+      "text": ""
+    },
+    "KETQUAKHAMTHILUC_COKINH_MATPHAI": {
+      "text": ""
+    },
+    "KETQUAKHAMTHILUC_COKINH_MATTRAI": {
+      "text": ""
+    },
+    "KETQUAKHAMTHINHLUC_TAITRAI_NOITHUONG": {
+      "text": ""
+    },
+    "KETQUAKHAMTHINHLUC_TAITRAI_NOITHAM": {
+      "text": ""
+    },
+    "KETQUAKHAMTHINHLUC_TAIPHAI_NOITHUONG": {
+      "text": ""
+    },
+    "KETQUAKHAMTHINHLUC_TAIPHAI_NOITHAM": {
+      "text": ""
+    },
+    "KETQUAKHAM_HAMTREN": {
+      "text": ""
+    },
+    "KETQUAKHAM_HAMDUOI": {
+      "text": ""
+    }
+  },
+  "lab_choice": "Không",
+  "lab_doctor": "Dương Nguyễn Duy",
+  "health": "Năm",
+  "conclusion_doctor": "BS. Nhữ Vĩnh Liêm"
+}
